@@ -1,0 +1,4 @@
+# Minimal dependencies for the PLC Fire Detection System
+
+# No external packages required for the provided scripts.
+# Add packages here if you expand the project (e.g., flask, paho-mqtt)
